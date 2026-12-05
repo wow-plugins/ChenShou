@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: 趁手 |cff7fff7fChenShou|r
+## Notes: 保留系统界面，只把用着不顺手的地方调顺手。/chenshou 查看和开关各项功能
+## Author: liuyang
+## Version: 0.1.5
+## SavedVariables: ChenShouDB
+
+Core.lua
+QuickMark.lua
